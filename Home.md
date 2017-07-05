@@ -5,6 +5,7 @@
 * gem install jekyll bundler
 
 See : https://jekyllrb.com/docs/quickstart/
+
 Using bash in Windows for installation : https://jekyllrb.com/docs/windows/#installation
 
 ### Basic 
