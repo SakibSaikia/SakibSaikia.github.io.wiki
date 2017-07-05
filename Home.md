@@ -1,11 +1,12 @@
 
-##First Time Setup
+### First Time Setup
 * Install Ruby
 * Install RubyGems
+* gem install jekyll bundler
 
 See : https://jekyllrb.com/docs/quickstart/
 
-##Basic 
+### Basic 
 * jekyll build (or bundle exec jekyll build)
 * jekyll serve (or bundle exec jekyll serve)
 
