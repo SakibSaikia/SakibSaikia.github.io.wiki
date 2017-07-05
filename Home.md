@@ -1,3 +1,9 @@
+First Time Setup
+* Install Ruby
+* Install RubyGems
+
+See : https://jekyllrb.com/docs/quickstart/
+
 Basic 
 * jekyll build
 * jekyll serve
