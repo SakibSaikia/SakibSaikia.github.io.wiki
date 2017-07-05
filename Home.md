@@ -1,12 +1,13 @@
-First Time Setup
+
+##First Time Setup
 * Install Ruby
 * Install RubyGems
 
 See : https://jekyllrb.com/docs/quickstart/
 
-Basic 
-* jekyll build
-* jekyll serve
+##Basic 
+* jekyll build (or bundle exec jekyll build)
+* jekyll serve (or bundle exec jekyll serve)
 
 Changing Code Font size - http://vps.abeysuriya.com/2015/09/17/jekyll-syntax-highlighting.html
 
