@@ -8,6 +8,11 @@ See : https://jekyllrb.com/docs/quickstart/
 
 Using bash in Windows for installation : https://jekyllrb.com/docs/windows/#installation
 
+### In case of Installation errors
+* Install zlib. `sudo apt-get install zlib1g-dev`
+* Install nokogiri. `sudo gem install nokogiri -v '1.8.1'`
+* `bundle update`
+
 ### Basic 
 * jekyll build (or bundle exec jekyll build)
 * jekyll serve (or bundle exec jekyll serve)
