@@ -1,8 +1,17 @@
 
 ### First Time Setup
+* Update packages
+  * sudo apt-get update
+  * sudo apt-get upgrade -y
+* Install build environment
+  * sudo apt-get install make build-essential
 * Install Ruby
+  * sudo apt-get install ruby
+  * sudo apt-get install ruby-dev
+  * sudo apt-get install ruby2.3-dev
 * Install RubyGems
-* gem install jekyll bundler
+* Install Jekyll and bundler
+  * gem install jekyll bundler
 
 See : https://jekyllrb.com/docs/quickstart/
 
