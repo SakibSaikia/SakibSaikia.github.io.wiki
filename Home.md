@@ -26,6 +26,8 @@ Using bash in Windows for installation : https://jekyllrb.com/docs/windows/#inst
 * jekyll build (or bundle exec jekyll build)
 * jekyll serve (or bundle exec jekyll serve)
 
+Run the above from a bash window using WSL from the base directory. You might have to do `sudo install bundle` once before you can run bundle exec.
+
 Changing Code Font size - http://vps.abeysuriya.com/2015/09/17/jekyll-syntax-highlighting.html
 
 Math - http://gastonsanchez.com/visually-enforced/opinion/2014/02/16/Mathjax-with-jekyll/
