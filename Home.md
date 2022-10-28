@@ -8,10 +8,10 @@
 * Install Ruby
   * sudo apt-get install ruby
   * sudo apt-get install ruby-dev
-  * sudo apt-get install ruby2.3-dev
+  * sudo apt-get install ruby2.7-dev
 * Install RubyGems
 * Install Jekyll and bundler
-  * gem install jekyll bundler
+  * sudo gem install jekyll bundler
 
 See : https://jekyllrb.com/docs/quickstart/
 
