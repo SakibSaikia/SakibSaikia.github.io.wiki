@@ -1,17 +1,21 @@
 
 ### First Time Setup
+* Install WSL from an admin cmd prompt
+  * `wsl --install Ubuntu`
+* Type `bash` to switch to WSL environment
 * Update packages
-  * sudo apt-get update
-  * sudo apt-get upgrade -y
+  * `sudo apt-get update`
+  * `sudo apt-get upgrade -y`
 * Install build environment
-  * sudo apt-get install make build-essential
+  * `sudo apt-get install make build-essential`
 * Install Ruby
-  * sudo apt-get install ruby
-  * sudo apt-get install ruby-dev
-  * sudo apt-get install ruby2.7-dev
-* Install RubyGems
+  * `sudo apt-get install ruby`
+  * `sudo apt-get install ruby-dev`
+  * `sudo apt-get install ruby2.7-dev`
+* Upgrade RubyGems
+  * `sudo gem update --system`
 * Install Jekyll and bundler
-  * sudo gem install jekyll bundler
+  * `sudo gem install jekyll bundler`
 
 See : https://jekyllrb.com/docs/quickstart/
 
