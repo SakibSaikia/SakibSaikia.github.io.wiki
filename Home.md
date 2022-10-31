@@ -26,6 +26,9 @@ Using bash in Windows for installation : https://jekyllrb.com/docs/windows/#inst
 * Install nokogiri. `sudo gem install nokogiri -v '1.8.1'`
 * `bundle update`
 
+### Upgrading
+* `bundle update jekyll` See https://jekyllrb.com/docs/upgrading/
+
 ### Basic 
 * jekyll build (or bundle exec jekyll build)
 * jekyll serve (or bundle exec jekyll serve)
