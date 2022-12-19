@@ -32,6 +32,7 @@ Using bash in Windows for installation : https://jekyllrb.com/docs/windows/#inst
 ### Basic 
 * jekyll build (or bundle exec jekyll build)
 * jekyll serve (or bundle exec jekyll serve)
+* `bundle exec jekyll serve --livereload` to refresh automatically
 
 Run the above from a bash window using WSL from the base directory. You might have to do `sudo install bundle` once before you can run bundle exec.
 
