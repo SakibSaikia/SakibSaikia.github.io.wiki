@@ -1,7 +1,7 @@
 
 ### First Time Setup
 * Install WSL from an admin cmd prompt
-  * `wsl --install Ubuntu`
+  * `wsl --install -d Ubuntu`
 * Type `bash` to switch to WSL environment
 * Update packages
   * `sudo apt-get update`
